@@ -25,10 +25,6 @@ We first identified the RCP-PCR indices and target region from each sequencing r
 
 
 
-Please contact dan.yamamoto.evans [at] gmail.com for quick response to resolve any bugs or for feature updates.
-
-
-
 
 ## Contact information
 
